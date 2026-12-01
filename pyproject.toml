@@ -12,9 +12,12 @@ authors = [
   { name = "Fouad Abiad" },
 ]
 dependencies = [
+  "cripser",
+  "gudhi",
   "matplotlib",
   "numpy",
   "psutil",
+  "scipy",
   "torch",
   "tqdm",
 ]
